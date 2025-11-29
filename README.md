@@ -19,7 +19,7 @@ This project helped me understand game logic, DOM manipulation, and responsive U
 
 
 ##  Live Demo
-*(Add your GitHub Pages link here)*
+https://github.com/lokessharma2705-dev/Tic-Tac-Toe-Game
 
 ##  How to Run
 Just open the `index.html` file in any browser.
