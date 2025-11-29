@@ -15,3 +15,12 @@ This project helped me understand game logic, DOM manipulation, and responsive U
 - DOM manipulation & event listeners
 - Grid-based UI layout
 - Logical thinking and game development basics
+
+
+
+##  Live Demo
+*(Add your GitHub Pages link here)*
+
+##  How to Run
+Just open the `index.html` file in any browser.
+
